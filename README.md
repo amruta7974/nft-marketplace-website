@@ -2,6 +2,11 @@
 
 A modern, fully responsive NFT marketplace landing page built with React and Tailwind CSS. This project features a sleek dark-themed design with purple-blue gradients, interactive components, smooth animations, and optimized mobile experience.
 
+
+## 🔗 Live Demo
+[![View Live on Vercel](https://img.shields.io/badge/View%20Live-Vercel-blueviolet?style=for-the-badge&logo=vercel)](https://nft-marketplace-website-cf7offx3u-amrutas-projects-2a7a7151.vercel.app)
+
+
 ## 🚀 Features
 
 - **Modern UI/UX Design**: Dark theme with blackish-purple gradient background and purple-blue accent colors
